@@ -1,6 +1,6 @@
 # 波域 WaveLab 1.0
 
-WaveLab 是面向 Windows 的通信系统仿真平台，桌面程序使用 C# 和 WPF。
+WaveLab 是面向 Windows 的通信系统仿真平台，桌面程序使用 C# 和 WPF。源代码由AI完成，仅供参考。
 
 ## 启动和工程
 
